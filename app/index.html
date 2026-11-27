@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black Friday Deal Finder — 80+ verified deals, checked Nov 27, 2026</title>
+<meta name="description" content="Real Black Friday and Cyber Monday deals, each price-checked at its store on Nov 27, 2026. Search and filter by category, store and discount, with an honest verdict on every deal.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23c8102e'/%3E%3Ctext x='16' y='22' font-size='14' font-family='Arial,sans-serif' font-weight='bold' fill='white' text-anchor='middle'%3EBF%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <div class="brand">
+      <span class="brand-mark">BF</span>
+      <div>
+        <h1>Black Friday Deal Finder</h1>
+        <p class="tagline">Real deals, checked at the store — not scraped, not guessed.</p>
+      </div>
+    </div>
+    <div class="stats" id="stats" aria-label="Deal counts"></div>
+  </div>
+</header>
+
+<nav class="toolbar wrap" aria-label="Search and filters">
+  <input id="q" type="search" placeholder="Search deals — try “TV”, “AirPods”, “Dyson”…" aria-label="Search deals" autocomplete="off">
+  <select id="cat" aria-label="Filter by category"></select>
+  <select id="store" aria-label="Filter by store"></select>
+  <select id="off" aria-label="Filter by discount">
+    <option value="0">Any discount</option>
+    <option value="20">20% off or more</option>
+    <option value="30">30% off or more</option>
+    <option value="40">40% off or more</option>
+    <option value="50">50% off or more</option>
+  </select>
+  <select id="verdict" aria-label="Filter by verdict">
+    <option value="">Any verdict</option>
+    <option value="low">All-time low</option>
+    <option value="big">Big drop (40%+)</option>
+    <option value="solid">Solid deal (25–39%)</option>
+    <option value="small">Small saving (15–24%)</option>
+    <option value="thin">Thin deal (under 15%)</option>
+  </select>
+  <select id="sort" aria-label="Sort deals">
+    <option value="off">Biggest % off first</option>
+    <option value="save">Biggest $ saving first</option>
+    <option value="price">Lowest price first</option>
+    <option value="name">Name A–Z</option>
+  </select>
+</nav>
+
+<div class="wrap">
+  <div class="chips" id="chips" aria-label="Category shortcuts"></div>
+  <p class="resultline" id="resultline"></p>
+</div>
+
+<main class="wrap">
+  <section id="compare" aria-label="Same product, compared across stores"></section>
+  <section id="grid" class="grid" aria-label="Deals"></section>
+  <p class="empty" id="empty" hidden>No deals match those filters. Clear the search or lower the discount bar.</p>
+</main>
+
+<section class="wrap method" aria-label="How we checked">
+  <h2>How every price was checked</h2>
+  <ol>
+    <li><strong>Found</strong> in a Black Friday roundup or store page on Nov 27, 2026.</li>
+    <li><strong>Checked</strong> against the store's own listing or a deals source that names the store — sale price, usual price and link all had to match.</li>
+    <li><strong>Verdict</strong> from the numbers: 40%+ off is a big drop, 25–39% solid, 15–24% a small saving, under 15% thin. “All-time low” only where the source states it.</li>
+    <li><strong>Dropped</strong> anything we could not verify. No invented prices, no stale sale prices from before this Black Friday.</li>
+  </ol>
+  <p class="fine">Prices move fast on Black Friday — the “checked” time on each card is when we last confirmed it. Always confirm the price on the store page before you buy. Links go to the store; we earn nothing from them.</p>
+</section>
+
+<footer class="wrap foot">
+  <p>Black Friday Deal Finder · <span id="footcount"></span> · All prices checked Nov 27, 2026 (Beijing time). Built for shoppers, not for ads.</p>
+</footer>
+</body>
+</html>
